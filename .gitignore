@@ -1,0 +1,12 @@
+# 本地构建源文件，不上传
+_*
+插件包_230个.zip
+官方订阅_live.json
+官方站点_live.html
+build_site.py
+site_template.html
+插件清单.xlsx
+发布包_GitHub上传用.zip
+一键整理插件包.bat
+__pycache__/
+*.pyc
