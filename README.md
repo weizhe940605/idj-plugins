@@ -4,16 +4,17 @@
 
 ## 当前状态（2026-12-04）
 
-**站点还没有上线，订阅地址暂时是 404。**
+**站点已上线，订阅地址可用。**
 
-| 地址 | 当前结果 |
+| 地址 | 验证结果 |
 | --- | --- |
-| `https://sunjun0621.github.io/idj-plugins/` | HTTP 404 |
-| `https://sunjun0621.github.io/idj-plugins/subscription.json` | HTTP 404 |
+| `https://sunjun0621.github.io/idj-plugins/` | HTTP 200 |
+| `https://sunjun0621.github.io/idj-plugins/subscription.json` | HTTP 200 |
+| `https://sunjun0621.github.io/idj-plugins/subscription-all.json` | HTTP 200 |
 
-原因：GitHub 仓库 `sunjun0621/idj-plugins` 还不存在，GitHub Pages 也没有启用。本地站点文件已经全部生成好，按第 2 节发布后，上面的订阅地址就可以使用。
+发布记录：仓库 `https://github.com/sunjun0621/idj-plugins` 为 Public，默认分支 `main`，GitHub Pages 已启用并构建完成，首次发布提交 `a54d525`。
 
-本地校验结果：默认订阅 216 条、全量订阅 230 条、`packages/` 230 个安装包，订阅清单引用的安装包无缺失。GitHub CLI 已登录 `sunjun0621`，具备 `repo` 权限，只差创建仓库并开启 Pages。
+线上校验结果：默认订阅 216 条、全量订阅 230 条、`packages/` 230 个安装包、订阅清单引用的安装包无缺失。
 
 ## 1. 文件说明
 
@@ -48,7 +49,7 @@
 
 GitHub Pages 的免费方案要求仓库是 Public，发布后任何人拿到链接都能直接访问页面和 230 个安装包。`robots.txt` 只是不让搜索引擎收录，不是访问密码。如果需要真正的私有访问，要换用带登录保护的静态托管（例如 Cloudflare Pages + Access）。
 
-## 2. 首次发布到 GitHub Pages
+## 2. 发布到 GitHub Pages（已完成，留作重发参考）
 
 本地预览（只用于看页面效果，不会让外网订阅地址变成可用）：
 
