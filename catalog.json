@@ -1,9 +1,9 @@
 {
   "name": "i短剧 · 私人插件库",
-  "site": "https://sunjun0621.github.io/idj-plugins",
-  "subscription": "https://sunjun0621.github.io/idj-plugins/subscription.json",
-  "subscriptionAll": "https://sunjun0621.github.io/idj-plugins/subscription-all.json",
-  "officialSubscription": "https://my-name-is-alan.github.io/idj-plugins/subscription.json",
+  "site": "https://weizhe940605.github.io/idj-plugins",
+  "subscription": "https://weizhe940605.github.io/idj-plugins/subscription.json",
+  "subscriptionAll": "https://weizhe940605.github.io/idj-plugins/subscription-all.json",
+  "officialSubscription": "https://weizhe940605.github.io/idj-plugins/subscription.json",
   "counts": {
     "total": 230,
     "subscription": 216,
